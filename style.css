@@ -1,0 +1,23 @@
+/* Reset y base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #f5f7fb; color: #222; }
+
+/* Layout simple centrado */
+main { max-width: 900px; margin: 0 auto; padding: 24px; }
+header, footer { background: #ffffff; padding: 24px; border-bottom: 1px solid #e6e8ee; }
+footer { border-top: 1px solid #e6e8ee; border-bottom: none; }
+
+/* Tipografía */
+h1 { font-size: 2rem; margin-bottom: 8px; }
+h2 { font-size: 1.4rem; margin: 24px 0 12px; }
+p, li, a, small { font-size: 1rem; }
+
+/* Listas */
+ul { margin-left: 20px; }
+
+/* Tarjetas para secciones */
+section { background: #ffffff; padding: 16px 20px; margin: 12px 0; border: 1px solid #e6e8ee; border-radius: 12px; }
+
+/* Enlaces */
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
